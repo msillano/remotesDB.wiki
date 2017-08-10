@@ -1,0 +1,1 @@
+![concepts2](https://github.com/msillano/remotesDB/blob/master/documents/remotesDB/remoteDB-concepts2.gif)
